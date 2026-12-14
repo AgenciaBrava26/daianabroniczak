@@ -250,13 +250,14 @@ section{padding:80px 0}
 <style>
 .formatos{background:var(--card)}
 .formatos h2{font-size:clamp(40px,5.5vw,68px);margin-bottom:34px}
-.fmt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-@media(max-width:860px){.fmt{grid-template-columns:minmax(0,1fr)}}
+.fmt{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.fmt div{grid-column:span 2}.fmt div:nth-child(n+4){grid-column:span 3}
+@media(max-width:860px){.fmt{grid-template-columns:minmax(0,1fr)}.fmt div,.fmt div:nth-child(n+4){grid-column:auto}}
 .fmt div{border:1px solid var(--line);border-radius:18px;padding:24px;background:var(--bg)}
 .fmt h3{margin:0 0 8px;font-size:20px}
 .fmt p{margin:0;color:var(--mut);font-size:16px}
 .fmt div:nth-child(1) h3{color:var(--lima)}.fmt div:nth-child(2) h3{color:var(--rosa)}.fmt div:nth-child(3) h3{color:var(--lilas)}
-.fmt div:nth-child(4) h3{color:var(--lilas)}.fmt div:nth-child(5) h3{color:var(--lima)}.fmt div:nth-child(6) h3{color:var(--rosa)}
+.fmt div:nth-child(4) h3{color:var(--rosa)}.fmt div:nth-child(5) h3{color:var(--lima)}
 </style>
 <section class="formatos" id="formatos"><div class="wrap">
   <p class="kicker">Como sua marca entra</p>
@@ -266,7 +267,6 @@ section{padding:80px 0}
     <div><h3>Review sincero</h3><p>K-beauty, moda e lifestyle testados de verdade, com a opinião franca que dá credibilidade à indicação.</p></div>
     <div><h3>Stories do dia a dia</h3><p>Sequências na rotina da Day, com link e chamada direta para a sua marca.</p></div>
     <div><h3>Viagens</h3><p>Coreia e Japão em 2027: espaço para companhias aéreas, turismo, hotelaria e beleza coreana.</p></div>
-    <div><h3>LIVE no TikTok</h3><p>Lives com amigos coreanos e estrangeiros, com produto ao vivo e venda pelo TikTok Shop.</p></div>
     <div><h3>Presença e campanha</h3><p>Eventos, ensaios e campanhas como modelo e atriz.</p></div>
   </div>
 </div></section>
