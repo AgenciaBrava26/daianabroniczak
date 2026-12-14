@@ -105,27 +105,68 @@ section{padding:80px 0}
 </div></section>
 
 <style>
-.numeros{background:var(--lilas);color:#120a22}
+.numeros{background:var(--lilas);color:#120a22;padding:70px 0 0;overflow:hidden}
 .numeros .kicker{color:#3b1d8f}
-.numeros h2{font-size:clamp(40px,5.5vw,68px);margin-bottom:36px}
-.grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-@media(max-width:860px){.grade{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.num{background:#120a22;color:var(--ink);border-radius:18px;padding:24px}
-.num b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(40px,5vw,58px);line-height:1;color:var(--lima)}
-.num span{display:block;margin-top:8px;color:var(--mut);font-size:15px}
-.nota{margin:18px 0 0;font-size:13px;color:#3b1d8f}
+.nm{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:center}
+@media(max-width:860px){.nm{grid-template-columns:minmax(0,1fr);gap:40px}}
+.fone{position:relative;max-width:330px;margin:auto;transform:rotate(-4deg)}
+.fone a{display:block;border-radius:34px;overflow:hidden;border:10px solid #120a22;box-shadow:0 40px 80px rgba(18,10,34,.45);aspect-ratio:9/16;background:#120a22}
+.fone img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.fone a:hover img{transform:scale(1.05)}
+.fone .play{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.fone .play i{width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;font-style:normal;font-size:26px;color:#111;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.stk{position:absolute;font-weight:800;line-height:1.05;border-radius:16px;padding:12px 16px;box-shadow:0 14px 30px rgba(18,10,34,.35)}
+.stk b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:44px}
+.stk.v{background:var(--lima);right:-34px;top:8%;transform:rotate(8deg)}
+.stk.x{background:var(--verm);color:#fff;left:-30px;bottom:12%;transform:rotate(-6deg);font-size:15px}
+@media(max-width:500px){.stk.v{right:-8px}.stk.x{left:-8px}}
+.numeros h2{font-size:clamp(44px,6.4vw,86px);margin-bottom:28px}
+.numeros h2 em{font-style:normal;color:#fff;-webkit-text-stroke:0}
+.lin{border-top:2px solid rgba(18,10,34,.25);padding:16px 0;display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:22px;align-items:center}
+.lin b{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(46px,5.4vw,72px);line-height:1}
+.lin p{margin:0;font-size:17px}
+.lin p strong{display:block;font-size:19px}
+.lin.nf b{background:#e50914;color:#fff;padding:2px 14px 6px;border-radius:8px;font-size:clamp(38px,4.4vw,58px)}
+.nota{margin:14px 0 0;font-size:13px;color:#3b1d8f}
+@media(max-width:600px){.lin{grid-template-columns:minmax(0,1fr);gap:6px}.fone{max-width:240px}}
+.tick{margin-top:60px;background:#120a22;color:var(--lima);white-space:nowrap;overflow:hidden;padding:16px 0;font-family:Anton,sans-serif;font-size:26px;letter-spacing:1px}
+.tick div{display:inline-block;animation:tk 28s linear infinite}
+.tick span{margin:0 18px}.tick span:nth-child(even){color:var(--rosa)}
+@keyframes tk{to{transform:translateX(-50%)}}
 </style>
-<section class="numeros" id="numeros"><div class="wrap">
-  <p class="kicker">Números</p>
-  <h2>Alcance de verdade, todo dia.</h2>
-  <div class="grade">
-    <div class="num"><b>993 mil</b><span>seguidores no Instagram</span></div>
-    <div class="num"><b>2 mi</b><span>visualizações no Reels de maior alcance</span></div>
-    <div class="num"><b>100–200 mil</b><span>visualizações por Reels, nos mais recentes</span></div>
-    <div class="num"><b>Netflix</b><span>creator do React Meu Namorado Coreano</span></div>
+<section class="numeros" id="numeros"><div class="wrap nm">
+  <div class="fone">
+    <a href="https://www.instagram.com/reel/DWJZ4R4jvko/" target="_blank" rel="noopener" aria-label="Ver o Reels de 2 milhões de visualizações no Instagram"><img src="reel-1.webp" alt="Reels da Day sobre K-pop com humor" loading="lazy"></a>
+    <span class="play"><i>▶</i></span>
+    <div class="stk v"><b>2 MI</b>de views</div>
+    <div class="stk x">2x a base<br>de seguidores</div>
   </div>
-  <p class="nota">Dados públicos do perfil em dezembro de 2026. Público, alcance e cidades: relatório completo sob pedido.</p>
-</div></section>
+  <div>
+    <p class="kicker">Números</p>
+    <h2>Quando a Day posta, <em>o Brasil assiste.</em></h2>
+    <div class="lin"><b data-n="2000000" data-f="mi">2 mi</b><p><strong>Visualizações num único Reels</strong>O conteúdo fura a bolha e chega a muito mais gente do que quem já segue.</p></div>
+    <div class="lin"><b data-n="993" data-f="mil">993 mil</b><p><strong>Seguidores no Instagram</strong>Uma comunidade que escolheu acompanhar a Day todos os dias.</p></div>
+    <div class="lin"><b>100–200 mil</b><p><strong>Views em cada Reels recente</strong>Constância, não sorte: alcance alto post após post.</p></div>
+    <div class="lin nf"><b>Netflix</b><p><strong>Escolhida pela Netflix</strong>Creator do React Meu Namorado Coreano.</p></div>
+    <p class="nota">Dados públicos do perfil em dezembro de 2026. Público, alcance e cidades: relatório completo sob pedido.</p>
+  </div>
+</div>
+<div class="tick" aria-hidden="true"><div><span>K-BEAUTY ✦</span><span>K-POP ✦</span><span>MODA ✦</span><span>COREIA ✦</span><span>JAPÃO ✦</span><span>HUMOR ✦</span><span>ATUAÇÃO ✦</span><span>K-BEAUTY ✦</span><span>K-POP ✦</span><span>MODA ✦</span><span>COREIA ✦</span><span>JAPÃO ✦</span><span>HUMOR ✦</span><span>ATUAÇÃO ✦</span></div></div>
+</section>
+<script>
+(function(){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window))return;
+  var els=document.querySelectorAll('.lin b[data-n]');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;io.unobserve(e.target);
+    var el=e.target,n=+el.dataset.n,f=el.dataset.f,t0=performance.now(),fim=el.textContent;
+    (function tick(t){var p=Math.min((t-t0)/1400,1),k=1-Math.pow(1-p,3),v=n*k;
+      el.textContent=f==='mi'?(v/1e6).toFixed(p<1?1:0).replace('.',',')+' mi':Math.round(v)+' mil';
+      if(p<1)requestAnimationFrame(tick);else el.textContent=fim;})(t0);
+  });},{threshold:.6});
+  els.forEach(function(el){io.observe(el)});
+})();
+</script>
 
 <style>
 .conteudo h2{font-size:clamp(40px,5.5vw,68px);margin-bottom:10px}
