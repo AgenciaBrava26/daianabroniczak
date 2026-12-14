@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0d0a14;--ink:#f6f1ff;--mut:#b9add0;--lilas:#a98bff;--rosa:#ff9ed2;--verm:#e0263b;--lima:#d7ff3c;--card:#17121f;--line:rgba(255,255,255,.1)}
+:root{--bg:#0d0a14;--ink:#ffffff;--mut:#ffffff;--lilas:#a98bff;--rosa:#ff9ed2;--verm:#e0263b;--lima:#d7ff3c;--card:#17121f;--line:rgba(255,255,255,.16)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
@@ -91,7 +91,7 @@ section{padding:80px 0}
 .universo .kicker{margin-bottom:6px}
 .universo h2{font-size:clamp(36px,min(5vw,7.5vh),68px)}
 .universo h2 em{font-style:normal;color:var(--rosa)}
-.uni-top p{color:var(--mut);margin:0;font-size:15px;line-height:1.45}
+.uni-top p{color:var(--mut);margin:0;font-size:16.5px;line-height:1.45;font-weight:500}
 .uni-top p strong{color:var(--ink)}
 .portas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 @media(max-width:960px){.portas{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -100,10 +100,11 @@ section{padding:80px 0}
 .porta:hover{transform:translateY(-3px);border-color:var(--c)}
 .porta .ko{font-size:11px;letter-spacing:.14em;color:var(--c);font-weight:700}
 .porta h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(20px,3vh,26px);line-height:1;margin:5px 0 5px;color:var(--c)}
-.porta p{margin:0 0 9px;color:var(--mut);font-size:13.5px;line-height:1.4}
+.porta p{margin:0 0 9px;color:var(--mut);font-size:14.5px;line-height:1.4}
 .porta ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:5px}
-.porta li{font-size:11.5px;border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:var(--ink)}
-.porta li:first-child{border:0;padding-left:0;color:var(--mut);font-weight:700;letter-spacing:.05em;text-transform:uppercase;font-size:10.5px;align-self:center}
+.porta li{font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:var(--ink)}
+.porta li:first-child{border:0;padding-left:0;color:var(--mut);font-weight:700;letter-spacing:.05em;text-transform:uppercase;font-size:11.5px;align-self:center}
+@media(max-height:700px) and (min-width:961px){.porta{padding:11px 14px}.porta p{font-size:13.5px;margin-bottom:7px}.porta h3{margin:3px 0 4px}.uni-top p{font-size:15.5px}.universo .wrap{padding-top:12px;padding-bottom:12px}.uni-top{margin-bottom:12px}.portas{gap:10px}}
 .porta.foto{padding:0;overflow:hidden;border:0}
 .porta.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 12%}
 @media(max-width:960px){.porta.foto{min-height:300px}}
@@ -202,7 +203,7 @@ section{padding:80px 0}
 .reel .play{position:absolute;top:12px;right:12px;z-index:2;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.9);color:#111;display:grid;place-items:center;font-size:15px}
 .reel .info{position:absolute;left:14px;right:14px;bottom:12px;z-index:2}
 .reel .info b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:28px;color:var(--lima)}
-.reel .info span{font-size:13px;color:#eee}
+.reel .info span{font-size:14px;color:#fff;font-weight:600}
 </style>
 <section class="conteudo" id="conteudo"><div class="wrap">
   <p class="kicker">Conteúdo</p>
@@ -232,7 +233,7 @@ section{padding:80px 0}
 .mg h3{margin:0 0 12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
 .mg ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
 .mg li{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(18px,min(2vw,3.3vh),25px);line-height:1.15}
-.mg li small{font-family:Archivo,sans-serif;text-transform:none;font-size:12px;color:var(--mut);margin-left:6px}
+.mg li small{font-family:Archivo,sans-serif;text-transform:none;font-size:13px;color:var(--mut);margin-left:6px}
 </style>
 <section class="marcas" id="marcas"><div class="wrap">
   <div class="topo">
@@ -255,7 +256,7 @@ section{padding:80px 0}
 @media(max-width:860px){.fmt{grid-template-columns:minmax(0,1fr)}.fmt div,.fmt div:nth-child(n+4){grid-column:auto}}
 .fmt div{border:1px solid var(--line);border-radius:18px;padding:24px;background:var(--bg)}
 .fmt h3{margin:0 0 8px;font-size:20px}
-.fmt p{margin:0;color:var(--mut);font-size:16px}
+.fmt p{margin:0;color:var(--mut);font-size:17px}
 .fmt div:nth-child(1) h3{color:var(--lima)}.fmt div:nth-child(2) h3{color:var(--rosa)}.fmt div:nth-child(3) h3{color:var(--lilas)}
 .fmt div:nth-child(4) h3{color:var(--rosa)}.fmt div:nth-child(5) h3{color:var(--lima)}
 </style>
@@ -276,11 +277,11 @@ section{padding:80px 0}
 .contato .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center}
 @media(max-width:860px){.contato .wrap{grid-template-columns:minmax(0,1fr)}}
 .contato h2{font-size:clamp(44px,6vw,80px);margin-bottom:20px}
-.contato p{color:var(--mut);margin:0 0 24px}
+.contato p{color:var(--mut);margin:0 0 24px;font-size:18px}
 .contato .cta{display:flex;flex-wrap:wrap;gap:10px}
 .contato img{border-radius:18px;aspect-ratio:1;object-fit:cover;width:100%}
 .contato .dados{margin-top:22px;font-size:15px;color:var(--mut)}
-footer{border-top:1px solid var(--line);padding:24px 0;font-size:13px;color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:24px 0;font-size:14px;color:var(--mut)}
 </style>
 <section class="contato" id="contato"><div class="wrap">
   <div>
