@@ -217,16 +217,33 @@ section{padding:80px 0}
 </div></section>
 
 <style>
-.marcas{border-top:1px solid var(--line)}
-.marcas .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:center}
-@media(max-width:860px){.marcas .wrap{grid-template-columns:minmax(0,1fr)}}
-.marcas h2{font-size:clamp(36px,5vw,58px)}
-.nomes{display:flex;flex-wrap:wrap;gap:12px}
-.nomes span{font-family:Anton,sans-serif;font-size:clamp(26px,3.4vw,40px);text-transform:uppercase;border:1px solid var(--line);border-radius:14px;padding:10px 20px}
+.marcas{border-top:1px solid var(--line);padding:0;min-height:calc(100svh - 62px);display:flex;align-items:center}
+.marcas .wrap{width:100%;padding-top:28px;padding-bottom:28px}
+.marcas .topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end;margin-bottom:20px}
+@media(max-width:860px){.marcas .topo{grid-template-columns:minmax(0,1fr);gap:10px}}
+.marcas h2{font-size:clamp(34px,min(4.8vw,7vh),64px)}
+.marcas h2 em{font-style:normal;color:var(--lima)}
+.marcas .topo p{margin:0;color:var(--mut);font-size:15px}
+.mgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:960px){.mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+.mg{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.mg h3{margin:0 0 12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
+.mg ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.mg li{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(18px,min(2vw,3.3vh),25px);line-height:1.15}
+.mg li small{font-family:Archivo,sans-serif;text-transform:none;font-size:12px;color:var(--mut);margin-left:6px}
 </style>
 <section class="marcas" id="marcas"><div class="wrap">
-  <div><p class="kicker">Já trabalhou com</p><h2>Marcas que já confiaram na Day.</h2></div>
-  <div class="nomes"><span>Netflix</span><span>Calvin Klein</span><span>Coach</span><span>Coca-Cola</span><span>Sprite</span></div>
+  <div class="topo">
+    <div><p class="kicker">Já trabalhou com</p><h2>Marcas que já passaram <em>pelo universo da Day.</em></h2></div>
+    <p>De streaming a moda, de K-beauty a turismo: marcas que já estiveram com a Day em campanhas, conteúdos, eventos e experiências.</p>
+  </div>
+  <div class="mgrid">
+    <div class="mg" style="--c:#e50914"><h3>Entretenimento e TV</h3><ul><li>Netflix</li><li>SBT</li><li>Hello Kitty <small>Eat Asia</small></li><li>Hallyu Fest</li></ul></div>
+    <div class="mg" style="--c:var(--rosa)"><h3>Moda e beleza</h3><ul><li>Calvin Klein</li><li>Coach</li><li>Nike</li><li>Shein</li><li>Mary Kay</li><li>Atomy <small>K-beauty</small></li><li>AB Clinic <small>Seul</small></li></ul></div>
+    <div class="mg" style="--c:var(--lima)"><h3>Comida e bebida</h3><ul><li>Coca-Cola</li><li>Sprite</li><li>Starbucks</li><li>Kopenhagen</li><li>Spaten</li><li>Doshirak <small>Korea</small></li></ul></div>
+    <div class="mg" style="--c:var(--lilas)"><h3>Turismo e eventos</h3><ul><li>Beto Carrero World</li><li>Oktoberfest Blumenau</li><li>Hotel Nikkey</li><li>Luz Plaza Hotel</li></ul></div>
+  </div>
 </div></section>
 
 <style>
