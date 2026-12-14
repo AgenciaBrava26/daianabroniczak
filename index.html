@@ -44,7 +44,7 @@ section{padding:80px 0}
 </style>
 <header class="top"><div class="wrap">
   <a class="logo" href="#topo">BRAVA<i>.</i></a>
-  <nav aria-label="Seções"><a href="#universo">Universo</a><a href="#numeros">Números</a><a href="#conteudo">Conteúdo</a><a href="#marcas">Marcas</a><a href="#formatos">Formatos</a><a href="#contato">Contato</a></nav>
+  <nav aria-label="Seções"><a href="#universo">Nichos</a><a href="#numeros">Números</a><a href="#conteudo">Conteúdo</a><a href="#marcas">Marcas</a><a href="#formatos">Formatos</a><a href="#contato">Contato</a></nav>
   <a class="btn cheio" href="https://wa.me/5521994794790?text=Ol%C3%A1!%20Quero%20uma%20proposta%20com%20a%20Day%20Broniczak." style="min-height:40px;padding:0 16px">Quero a Day</a>
 </div></header>
 
@@ -84,23 +84,42 @@ section{padding:80px 0}
 </div></section>
 
 <style>
-.universo .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px;align-items:center}
-@media(max-width:860px){.universo .wrap{grid-template-columns:minmax(0,1fr)}}
-.universo img{border-radius:18px;aspect-ratio:4/5;object-fit:cover;width:100%}
-.universo h2{font-size:clamp(40px,5.5vw,68px);margin-bottom:22px}
+.universo{padding:76px 0}
+.uni-top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:end;margin-bottom:34px}
+@media(max-width:860px){.uni-top{grid-template-columns:minmax(0,1fr);gap:14px}}
+.universo h2{font-size:clamp(42px,6vw,80px)}
 .universo h2 em{font-style:normal;color:var(--rosa)}
-.universo p{color:var(--mut);margin:0 0 14px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.tags span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
+.uni-top p{color:var(--mut);margin:0}
+.uni-top p strong{color:var(--ink)}
+.portas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:960px){.portas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.portas{grid-template-columns:minmax(0,1fr)}}
+.porta{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 20px 20px;transition:transform .25s,border-color .25s}
+.porta:hover{transform:translateY(-4px);border-color:var(--c)}
+.porta .ko{font-size:13px;letter-spacing:.15em;color:var(--c);font-weight:700}
+.porta h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:30px;line-height:1;margin:8px 0 8px;color:var(--c)}
+.porta p{margin:0 0 14px;color:var(--mut);font-size:15px;line-height:1.45}
+.porta .fit{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);opacity:.55;margin-bottom:6px}
+.porta ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.porta li{font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+.porta.foto{padding:0;overflow:hidden;border:0}
+.porta.foto img{width:100%;height:100%;object-fit:cover;min-height:280px}
+.porta.foto span{position:absolute;left:14px;bottom:14px;background:var(--lima);color:#111;font-weight:800;border-radius:10px;padding:8px 12px;font-size:14px;line-height:1.2}
 </style>
 <section class="universo" id="universo"><div class="wrap">
-  <img src="day-uniforme.webp" alt="Day Broniczak de uniforme estilo K-pop sob um holofote" loading="lazy">
-  <div>
-    <p class="kicker">O universo da Day</p>
-    <h2>A ponte entre o Brasil e a <em>Coreia</em>.</h2>
-    <p>Day é modelo e atriz, e transformou a paixão pela cultura coreana num perfil de quase 1 milhão de seguidores. Fala de K-beauty, K-pop, moda, viagens e da vida com o namorado coreano, sempre com humor e opinião sincera, inclusive comparando produtos e preços entre o Brasil e a Coreia.</p>
-    <p>Como atriz, ela entrega publi com roteiro, personagem e cena. É o tipo de creator que faz a marca virar parte da história, não um intervalo.</p>
-    <div class="tags"><span>K-beauty</span><span>K-pop</span><span>Moda</span><span>Lifestyle</span><span>Viagens Coreia e Japão</span><span>Atuação</span></div>
+  <div class="uni-top">
+    <div><p class="kicker">O universo da Day</p><h2>Um nicho. <em>Muitas portas.</em></h2></div>
+    <p>A cultura coreana é o território da Day, e dentro dele cabem vários nichos. <strong>Sua marca entra pela porta que conversa com o seu público</strong>, sempre com o humor, a atuação e a opinião sincera que fazem o conteúdo dela ser assistido até o fim.</p>
+  </div>
+  <div class="portas">
+    <div class="porta" style="--c:var(--rosa)"><div class="ko">뷰티 · K-BEAUTY</div><h3>Beleza coreana</h3><p>Skincare e maquiagem testados de verdade, com review franco e comparação Brasil × Coreia.</p><div class="fit">Combina com</div><ul><li>Skincare</li><li>Maquiagem</li><li>Cabelo</li><li>Farmácias</li></ul></div>
+    <div class="porta" style="--c:var(--lima)"><div class="ko">케이팝 · K-POP</div><h3>K-pop e fandom</h3><p>Humor com o universo dos fãs: os Reels de K-pop estão entre os de maior alcance do perfil.</p><div class="fit">Combina com</div><ul><li>Música e streaming</li><li>Shows e ingressos</li><li>Merch</li></ul></div>
+    <div class="porta" style="--c:var(--lilas)"><div class="ko">드라마 · TV</div><h3>Séries e realities</h3><p>Creator do React Meu Namorado Coreano da Netflix: fala de séries e realities coreanos com quem assiste.</p><div class="fit">Combina com</div><ul><li>Streaming</li><li>Lançamentos</li><li>Entretenimento</li></ul></div>
+    <div class="porta foto"><img src="day-uniforme.webp" alt="Day Broniczak de uniforme estilo K-pop sob um holofote" loading="lazy"><span>Modelo e atriz:<br>publi com cena e personagem</span></div>
+    <div class="porta" style="--c:var(--lilas)"><div class="ko">패션 · K-FASHION</div><h3>Moda e estilo</h3><p>Looks de inspiração coreana e trabalhos como modelo, do editorial ao dia a dia.</p><div class="fit">Combina com</div><ul><li>Moda</li><li>Acessórios</li><li>Calçados</li><li>Perfumes</li></ul></div>
+    <div class="porta" style="--c:var(--rosa)"><div class="ko">사랑 · AMOR</div><h3>Namoro coreano</h3><p>A vida com o namorado coreano: choque cultural, rotina e muita comédia a dois.</p><div class="fit">Combina com</div><ul><li>Presentes</li><li>Datas especiais</li><li>Casa e lifestyle</li></ul></div>
+    <div class="porta" style="--c:var(--lima)"><div class="ko">여행 · VIAGEM</div><h3>Coreia e Japão</h3><p>Viagem pelos dois países em 2027: roteiro, bastidores e dicas para o público que sonha em ir.</p><div class="fit">Combina com</div><ul><li>Companhias aéreas</li><li>Turismo e hotéis</li><li>Seguro e chip</li><li>Câmbio</li></ul></div>
+    <div class="porta" style="--c:var(--rosa)"><div class="ko">쇼핑 · COMPRAS</div><h3>Compara tudo</h3><p>Preços, produtos e hábitos comparados entre os dois países, com olhar de quem vive os dois lados.</p><div class="fit">Combina com</div><ul><li>E-commerce</li><li>Conta e cartão global</li><li>Importados</li></ul></div>
   </div>
 </div></section>
 
